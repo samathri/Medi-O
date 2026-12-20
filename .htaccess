@@ -25,3 +25,7 @@ AddType application/manifest+json .webmanifest
 RedirectMatch 404 ^/(.*/)?cron/
 RedirectMatch 404 ^/(.*/)?mobile/
 RedirectMatch 404 ^/(.*/)?docs/
+
+# Never serve the repository copy or deployment files
+RedirectMatch 404 ^/(.*/)?\.(git|github|vercelignore|gitignore)
+RedirectMatch 404 ^/(.*/)?(vercel|package|package-lock)\.json$
