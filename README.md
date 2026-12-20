@@ -50,7 +50,13 @@ That's it. PHPMailer + the QR library are bundled in `vendor/`
 | Pharmacist | `pharmacist@medi-o.lk` | `Pharma@123` |
 | Customer | `demo@medi-o.lk` *(or phone `0771234567`)* | `Demo@123` |
 
-> ⚠️ Change these passwords before putting the system online.
+> ⚠️ These are demo passwords for a fresh local install. **On a live site, replace every one of them** from the server command line (nothing is typed into a web page or saved in shell history):
+>
+> ```
+> php database/set-password.php admin@medi-o.lk
+> php database/set-password.php pharmacist@medi-o.lk
+> php database/set-password.php demo@medi-o.lk
+> ```
 
 ## 🔌 Optional integrations (all free)
 

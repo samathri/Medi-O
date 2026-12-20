@@ -41,8 +41,10 @@ function send_mail(string $to, string $subject, string $html): bool
         $mail->Subject = $subject;
         $mail->Body = $html;
         $mail->AltBody = mail_plain_text($html);
+        $GLOBALS['medio_mail_error'] = null;
         return $mail->send();
     } catch (Throwable $e) {
+        $GLOBALS['medio_mail_error'] = $e->getMessage();
         error_log('Mail error: ' . $e->getMessage());
         return false;
     }
