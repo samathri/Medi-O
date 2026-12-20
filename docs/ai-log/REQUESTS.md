@@ -85,3 +85,8 @@ _Auto-logged by the optimize-token-usage hook. Append-only; grep or tail, never 
 - 2026-12-20 20:03 | session 92428c9b | auto
   > remove the mobile app from the repo
   > passwords were changed
+- 2026-12-20 20:17 | session 92428c9b | auto
+  > Confirm email works on the server
+  > launch here
+- 2026-12-20 20:18 | session 92428c9b | auto
+  > logged in
