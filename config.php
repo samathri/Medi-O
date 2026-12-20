@@ -38,6 +38,8 @@ $defaults = [
     // Powers the AI prescription reader. Blank = pharmacist enters items manually.
     'GEMINI_API_KEY' => '',
     'GEMINI_MODEL' => 'gemini-flash-latest',
+    // Tried first by the prescription reader: answers in seconds. GEMINI_MODEL is the fallback.
+    'AI_FAST_MODEL' => 'gemini-flash-lite-latest',
 
     'APP_DEBUG' => false, // set true in config.local.php only while developing
     // Testing only: lets "Pay online" use a pretend gateway when PayHere keys are missing.
