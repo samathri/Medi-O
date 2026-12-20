@@ -5,3 +5,6 @@ uploads/prescriptions/*
 uploads/chat/*
 *.zip
 medi-o (1).sql
+
+# Android wrapper was removed from the project; ignore any local leftovers
+mobile/
